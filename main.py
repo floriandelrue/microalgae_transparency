@@ -263,7 +263,7 @@ def calculate_optimum_transparency_without_graph(your_loc, start_date_object, en
 st.title("Microalgae Transparency Model")
 #Description
 st.space("small")
-st.write("*This App has been built with Streamlit 1.62.0 and coded in Python 3.12.11 with Spyder 6.1.3. Maïa (Mistral-based AI agent, adapted and hosted on CEA's servers) and Claude were used for code verification and duplication.*")
+st.write("*This App has been built with Streamlit 1.62.0 and coded in Python 3.12.11 with Spyder 6.1.3. Maïa (Mistral-based AI agent, adapted and hosted on CEA's servers) and Claude Sonnet 5.5 were used for code verification and duplication.*")
 st.space("small")
 st.write("Alexander Huynh¹ ², Florian Delrue¹")
 st.write("¹ MicroAlgae Processes Platform, CEA, CEA Tech Région Sud - Provence-Alpes Côte d’Azur, F-13108 Saint Paul lez Durance, France.")
@@ -279,7 +279,7 @@ st.write(
     "power the energy demands of the culture system."
 )
 st.write(
-  "More information can be found in the associated article. "
+  "More information can be found in the associated article "Modeling Auxenochlorella protothecoides UTEX 29 growth under spectral filtering to optimize algovoltaic scenarios". "
   "*Link to the paper to come soon...*"
 )
 url_geopy = "https://geopy.readthedocs.io/en/stable/"
